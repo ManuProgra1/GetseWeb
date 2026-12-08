@@ -32,9 +32,6 @@ export default function ContactCTA() {
           <Button to="/contacto" size="lg">
             Cómo llegar
           </Button>
-          <Button to="/ministerios" variant="outline" size="lg" icon="arrow-up-right">
-            Quiero servir
-          </Button>
         </Reveal>
 
         <Reveal

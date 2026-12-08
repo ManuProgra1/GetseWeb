@@ -5,6 +5,9 @@ import SplitHeading from '../../components/common/split-heading'
 import ParallaxImage from '../../components/common/parallax-image'
 import Button from '../../components/common/button'
 import ContactCTA from '../../components/sections/contact-cta'
+import ExploradoresContent from '../../components/sections/exploradores-content'
+import MisioneritasContent from '../../components/sections/misioneritas-content'
+import JovenesContent from '../../components/sections/jovenes-content'
 import Lightbox from '../../components/common/lightbox'
 import { Icon } from '../../components/common/icons'
 import { useCollection } from '../../hooks/use-collection'
@@ -71,6 +74,10 @@ export default function MinistryDetail() {
   }
 
   const accent = ministry.acento || '#e6c9a1'
+  const slugActual = ministry.slug || ministry.id
+  const esExploradores = slugActual === 'exploradores'
+  const esMisioneritas = slugActual === 'misioneritas'
+  const esJovenes = slugActual === 'jovenes'
   const otherMinistries = items.filter((item) => item.id !== ministry.id).slice(0, 3)
 
   return (
@@ -120,9 +127,6 @@ export default function MinistryDetail() {
             </Reveal>
 
             <Reveal className="mt-9 flex flex-wrap gap-3" delay={0.3}>
-              <Button to="/contacto" size="md">
-                Quiero servir
-              </Button>
               <Button to="/ministerios" variant="outline" icon="arrow-left" iconPosition="left">
                 Todos los ministerios
               </Button>
@@ -216,6 +220,10 @@ export default function MinistryDetail() {
           </div>
         </div>
       </section>
+
+      {esExploradores && <ExploradoresContent />}
+      {esMisioneritas && <MisioneritasContent />}
+      {esJovenes && <JovenesContent />}
 
       <section className="bg-ink py-16 sm:py-24">
         <div className="shell">

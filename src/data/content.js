@@ -34,11 +34,12 @@ export const DEFAULT_SETTINGS = {
   descripcion:
     'Somos una comunidad cristiana que proclama el amor incondicional de Dios, forma discípulos y sirve con esperanza en Guatemala y las naciones.',
   logo: 'images/logo.jpg',
-  direccion: '',
+  direccion: '4.ª Avenida 4-13, Colonia Guajitos, Zona 21, Ciudad de Guatemala',
   telefono: '',
   whatsapp: '',
   correo: '',
-  mapaUrl: '',
+  mapaUrl:
+    'https://www.google.com/maps?q=4a%20Avenida%204-13%2C%20Colonia%20Guajitos%2C%20Zona%2021%2C%20Ciudad%20de%20Guatemala&output=embed',
   informacionGeneral:
     'Somos parte del movimiento de Asambleas de Dios en Guatemala. Creemos en la Biblia como Palabra de Dios, en la salvación por gracia mediante la fe en Jesucristo, y en el poder del Espíritu Santo para transformar vidas.',
   redesSociales: {
@@ -56,8 +57,13 @@ export const DEFAULT_SETTINGS = {
     { dia: 'Lunes', hora: 'Sin reunión', detalle: 'No hay servicio' },
     {
       dia: 'Martes',
-      hora: 'Hora por confirmar',
-      detalle: 'Casa de oración en casa de un hermano',
+      hora: '9:00 AM',
+      detalle: 'Ayuno de las diaconisas',
+    },
+    {
+      dia: 'Martes',
+      hora: 'Tarde',
+      detalle: 'Reunión en las casas',
     },
     { dia: 'Miércoles', hora: '7:00 – 8:00 PM', detalle: 'Fraternidad' },
     {
@@ -123,15 +129,17 @@ export const DEFAULT_MINISTRIES = [
     id: 'misioneritas',
     slug: 'misioneritas',
     nombre: 'Misioneritas',
-    lema: 'Semillas que crecen en misión',
+    lema: 'Porque nos interesamos, servimos',
     descripcion:
-      'Espacio enfocado en la formación espiritual y el desarrollo integral de las niñas, con enseñanzas, valores y proyectos que las invitan a amar a Dios y a servir a otros desde pequeñas.',
+      'Departamento de discipulado y formación cristiana enfocado en el desarrollo integral de niñas, adolescentes y jóvenes. Surgió en 1956 en Estados Unidos y se ha extendido por América Latina, con presencia activa en Guatemala.',
     objetivo:
-      'Formar niñas con identidad, carácter y corazón misionero, acompañándolas en su crecimiento espiritual y en su vida cotidiana.',
+      'Buscar el crecimiento espiritual, emocional, social y físico de las participantes con base en enseñanzas bíblicas, fomentando el servicio comunitario, la ayuda social y el involucramiento misionero y en la vida de la iglesia local.',
     actividades: [
-      'Reuniones y enseñanzas del ministerio',
-      'Proyectos de servicio y misión',
-      'Encuentros, retiros y actividades creativas',
+      'Clases bíblicas y discipulado por edades',
+      'Talleres de formación y crecimiento personal',
+      'Retiros y campamentos',
+      'Jornadas de apoyo social y servicio comunitario',
+      'Participación en los eventos de la congregación',
     ],
     responsable: '',
     imagenPrincipal: 'images/misioneritas.jpg',
@@ -139,22 +147,24 @@ export const DEFAULT_MINISTRIES = [
     galeria: [],
     estado: 'publicado',
     orden: 3,
-    acento: '#a7ba9f',
+    acento: '#cf7d96',
     pendiente: false,
   },
   {
     id: 'jovenes',
     slug: 'jovenes',
     nombre: 'Jóvenes',
-    lema: 'Una generación con propósito',
+    lema: 'Una sola misión',
     descripcion:
-      'Un espacio para la formación, la comunión y el crecimiento espiritual de los jóvenes. Creemos en una generación que vive su fe con autenticidad, que pregunta, que sirve y que transforma su entorno.',
+      'La Sociedad de Jóvenes reúne a la juventud de la iglesia para crecer en la fe y servir. Un ministerio con misión propia, liderazgo y programa, donde cada joven conoce a Cristo y lo hace conocido.',
     objetivo:
-      'Acompañar a los jóvenes a encontrar su identidad en Cristo, desarrollar sus dones y construir relaciones sanas dentro de la iglesia.',
+      'Trabajar por los jóvenes de la iglesia, para la iglesia y por los jóvenes que aún no conocen a Cristo: formando carácter, desarrollando dones y acompañando con oración.',
     actividades: [
-      'Reunión juvenil semanal',
-      'Grupos pequeños y discipulado',
-      'Retiros, encuentros y campañas',
+      'Reunión juvenil de los sábados',
+      'Estudios bíblicos y discipulado',
+      'Retiros, encuentros y vigilias',
+      'Actividades de servicio y evangelismo',
+      'Apoyo en los eventos de la congregación',
     ],
     responsable: '',
     imagenPrincipal: 'images/jovenes.jpg',

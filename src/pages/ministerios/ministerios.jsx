@@ -144,18 +144,6 @@ export default function Ministerios() {
             </div>
           )}
 
-          <Reveal className="mt-14 flex flex-col items-start justify-between gap-5 border-t border-ink/15 pt-8 sm:flex-row sm:items-center">
-            <p className="max-w-xl text-sm leading-relaxed text-ink/70">
-              No necesitas experiencia ni un don extraordinario para comenzar. Necesitas
-              disponibilidad y ganas de servir.
-            </p>
-            <Link
-              to="/contacto"
-              className="inline-flex items-center gap-2 font-mono text-[0.62rem] uppercase tracking-[0.2em] text-pine"
-            >
-              Quiero servir <Icon name="arrow-up-right" size={14} />
-            </Link>
-          </Reveal>
         </div>
       </section>
 

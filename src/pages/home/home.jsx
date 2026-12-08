@@ -1,7 +1,6 @@
 import Hero from '../../components/sections/hero'
 import Statement from '../../components/sections/statement'
 import ExpandMedia from '../../components/common/expand-media'
-import ServiceTimes from '../../components/sections/service-times'
 import MinistriesPreview from '../../components/sections/ministries-preview'
 import UpcomingEvents from '../../components/sections/upcoming-events'
 import HistoryTeaser from '../../components/sections/history-teaser'
@@ -43,7 +42,6 @@ export default function Home() {
         caption="No caminamos solos. Cada reunión es una oportunidad para recordar que Dios sigue escribiendo historias en medio de su pueblo."
       />
 
-      <ServiceTimes />
       <MinistriesPreview ministries={ministries} />
       <UpcomingEvents events={events} loading={loading} />
       <CommunityGallery />

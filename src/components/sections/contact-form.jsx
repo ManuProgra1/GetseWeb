@@ -9,7 +9,6 @@ import CustomSelect from '../common/custom-select'
 const SUBJECTS = [
   'Información general',
   'Visitar la iglesia',
-  'Quiero servir en un ministerio',
   'Petición de oración',
   'Eventos y actividades',
   'Otro',
